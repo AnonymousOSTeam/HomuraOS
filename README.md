@@ -19,7 +19,7 @@ subject to the following conditions:
   notice, this list of conditions and the following disclaimers in the
   documentation and/or other materials provided with the distribution.
 
-* Neither the names of [fullname], [project] nor the names of its
+* Neither the names of [Diego Rêgo], [HomuraOS] nor the names of its
   contributors may be used to endorse or promote products derived from
   this Software without specific prior written permission.
 
